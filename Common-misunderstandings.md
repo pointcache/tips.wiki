@@ -3,3 +3,4 @@ You are most likely asking about a final verdict on comparison between 2 massive
 Despite the fact that the end goal may be the same, they achieve it in different ways, aiming at different `requirements`
 appealing to different paradigms, use cases, having different licenses, approaches, services that fill different needs.
 TLDR: It is not possible to determine which is "better". 
+You can however, determine which is better for you particular needs, after some extensive analysis.
