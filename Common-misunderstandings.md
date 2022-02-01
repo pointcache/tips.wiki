@@ -8,7 +8,7 @@ You can however, determine which is better for your particular needs, after some
 
 ### I need help, but nobody answers.
 You most likely overestimated peoples capacity for clairvoyance. Most of the time such questions simply lack information
-necessary to respond. These simple list will help you resolve your issue faster:
+necessary to respond. This simple list will help you resolve your issue faster:
 1. Read your error message. Read it, like really, really read it. 
 2. Make sure you posted the error message in its full.
 3. Post the relevant code that causes the error.
