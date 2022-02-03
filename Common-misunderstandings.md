@@ -9,9 +9,11 @@ You can however, determine which is better for your particular needs, after some
 ### I need help, but nobody answers.
 You most likely overestimated peoples capacity for clairvoyance. Most of the time such questions simply lack information
 necessary to respond. This simple list will help you resolve your issue faster:
-1. Read your error message. Read it, like really, really read it. 
-2. Make sure you posted the error message in its full.
-3. Post the relevant code that causes the error.
-4. If you attempted a solution before and it didn't work, say it. Also read this - [https://xyproblem.info/](https://xyproblem.info/)
-5. If your code doesn't throw errors, but behaves erratically, provide a video of the problem.
-6. Be precise in what want to achieve.
+1. Post code.
+2. Post code.
+3. Read your error message. Read it, like really, really read it. 
+4. Make sure you posted the error message in its full.
+5. Post the relevant code that causes the error.
+6. If you attempted a solution before and it didn't work, say it. Also read this - [https://xyproblem.info/](https://xyproblem.info/)
+7. If your code doesn't throw errors, but behaves erratically, provide a video of the problem.
+8. Be precise in what want to achieve.
